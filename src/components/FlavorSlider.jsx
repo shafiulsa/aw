@@ -61,7 +61,7 @@ const FlavorSlider = () => {
         },
         "<"
       );
-  });
+  }, { dependencies: [isTablet] });
 
   return (
     <div ref={sliderRef} className="slider-wrapper">
